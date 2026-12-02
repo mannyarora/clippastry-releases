@@ -40,28 +40,32 @@ The search bar is always at the top of the grid. Start typing to filter your who
 <p align="center"><img src="docs/images/search.png" width="640" alt="Searching for 'sfo' shows three matching clips"></p>
 
 ### Pin your favorites
-Press **⌘P** or click the pin icon on a tile to pin something you paste often, like your email address, home address or a standard reply.
-- Pinned clips sit **first in the grid**.
+Press **⌘P** or click the pin icon on a tile to pin something you paste often, like your email address, home address, email signature or a standard reply.
+- Pinned clips live in the grid's own **Pinned** tab, so your recent copies get the whole grid. Press **Tab** (or click **Pinned**) to switch, then **⌘1**–**⌘9** or a click pastes one.
 - They **never age out** and **survive Clear History**.
+- **Search looks in both tabs.**
 - **⌘V ⌘V still pastes your latest copy**, not a pin.
-- They're also under **Pinned ▸** in the menu bar menu.
+- **Protected:** you can't delete a pinned clip unless you unpin it. If you try, ClipPastry tells you and offers an **Unpin** button.
 
-### Pinned clips are protected
-You can't delete a pinned clip unless you unpin it. If you try, ClipPastry tells you and offers an **Unpin** button.
-
-<p align="center"><img src="docs/images/pinned-protected.png" width="640" alt="Message: You can't delete a pinned clip unless you unpin it, with Unpin and OK buttons"></p>
+<p align="center"><img src="docs/images/pinned-tab.png" width="640" alt="The Pinned tab: an email signature, a home address, an email address and a standard reply"></p>
 
 ### Paste or delete several clips at once
 - **Select:** **⌘-click** tiles, **Shift-click** for a range, or **⌘A** for all.
 - **Paste them:** press **Return** or click **Paste**, and they're pasted one after another in the order you picked them, pictures too. **⇧Return** or **Together** joins the text into one paste, each clip on its own line.
 - **Delete them:** press **⌫** or click **Delete…** (for one clip, hover over its tile and click ✕).
-- ClipPastry **always asks first**, and **Esc** keeps everything. If your selection includes pinned clips, only the unpinned ones are removed.
+- ClipPastry **always asks first**, and **Esc** keeps everything. Pinned clips are never removed this way.
 
 <p align="center"><img src="docs/images/multi-select.png" width="640" alt="Three clips selected, with Paste, Together, Pin, iCloud, Delete and Done buttons"></p>
-<p align="center"><img src="docs/images/delete-confirm.png" width="640" alt="Confirmation: Remove 3 items from ClipPastry? 1 pinned clip is kept"></p>
+<p align="center"><img src="docs/images/delete-confirm.png" width="640" alt="Confirmation: Remove 3 items from ClipPastry?"></p>
 
 ### Paste as plain text
-Hold **⌥ Option** while choosing (⌥Return or ⌥-click) to paste without fonts, colors or links. That's useful when copying from a web page into an email or document.
+Hold **⌥ Option** while choosing (⌥Return or ⌥-click) to paste without fonts, colors or links. That's useful when copying from a web page into an email or document. Want that every time? Tick **Paste as Plain Text by Default** in the menu; then ⌥ keeps the formatting instead.
+
+### Fix text as you paste
+Right-click a text clip in the grid to paste it in **UPPERCASE**, **lowercase** or **Title Case**, **as one line** (great for text copied from a PDF, which breaks mid-sentence), or **without extra spaces**. The saved clip stays as it was.
+
+### Copy the text out of a picture
+Hover over a picture or screenshot in the grid and click the text button (or right-click → **Paste Text from Picture**). ClipPastry reads the words in it and pastes them as text. It's done on your Mac; nothing is uploaded.
 
 ### A popup for every copy
 A small, quiet popup shows what you just copied and which app it came from. You can turn it off, or move it to the top or bottom of the screen.
@@ -90,11 +94,9 @@ Need a boarding pass, an address, a link or a screenshot on your phone? Click **
 
 ### Lives in your menu bar
 Click the ClipPastry icon (a little grid that spells **C P**) for:
-- your **last 3 copies**,
-- your **Pinned** clips,
-- **See More…** to open the full grid,
-- **Open iCloud Drive Folder** to see the clips you've sent to iCloud,
-- the settings.
+- **Show Paste Grid** to open the grid,
+- **Open ClipPastry Folder in iCloud Drive** to see the clips you've sent to iCloud,
+- the settings, and **Copy from iPhone to Mac ↗** for how to send clips the other way.
 
 There's no Dock icon and nothing to manage. It starts by itself when you log in.
 
@@ -115,7 +117,9 @@ ClipPastry checks for new versions once a day and offers to install them. You ca
 |---|---|
 | **⌘V** (again) or **Return** | Paste the highlighted tile (your latest copy by default) |
 | **⌘1** … **⌘9** | Paste tile 1 to 9 |
-| **⌥** + any of the above | Paste as plain text |
+| **⌥** + any of the above | Paste as plain text (or with formatting, if plain text is your default) |
+| **Tab** | Switch between Recent and Pinned |
+| **Right-click** a tile | Paste in UPPERCASE / lowercase / Title Case, as one line, without extra spaces; or paste the text in a picture |
 | *type anything* | Search (numbers too) |
 | **← ↑ ↓ →** | Move around the grid |
 | **⌘P** | Pin / unpin |
@@ -163,6 +167,7 @@ ClipPastry is signed and **notarized by Apple**, so it opens without any "uniden
 | Remember last … copies | 99 (slider 9–99) |
 | Keep History After Restart | On |
 | Ask What to Paste on ⌘V | On |
+| Paste as Plain Text by Default | Off (⌥ swaps) |
 | PasteGrid Background: Light / Dark, Reset Size and Position | Light, 3×3 in the bottom right |
 | Copy New Screenshots | On |
 | Show macOS Screenshot Preview (the corner preview) | Off, so screenshots arrive instantly |
@@ -184,7 +189,7 @@ ClipPastry doesn't have the Accessibility permission. Click its menu bar icon �
 No, only the ⌘V shortcut does. Clicking Paste in a menu pastes as usual.
 
 **Can I use it with my iPhone?**
-Yes, two ways. **Save to iCloud Drive:** click ☁︎ on a clip and open it in the **Files** app on your iPhone (see [Send clips to your iPhone](#send-clips-to-your-iphone)). It stays there until you delete it. **Universal Clipboard:** pick any item in ClipPastry on your Mac and you can paste it on your iPhone within a couple of minutes. Things you copy on your iPhone usually show up in ClipPastry too.
+Yes, two ways. **Save to iCloud Drive:** click ☁︎ on a clip and open it in the **Files** app on your iPhone (see [Send clips to your iPhone](#send-clips-to-your-iphone)). It stays there until you delete it. **Universal Clipboard:** pick any item in ClipPastry on your Mac and you can paste it on your iPhone within a couple of minutes. Things you copy on your iPhone show up in ClipPastry too, once Handoff is on: see [From your iPhone to your Mac](https://clippastry.com/#iphone-to-mac).
 
 **How do I uninstall it?**
 Click the ClipPastry menu bar icon → **Uninstall ClipPastry…**. It asks first, then removes ClipPastry from Login Items and Privacy & Security, gives back macOS's screenshot preview, deletes your history and settings if you leave that ticked, and moves the app to the Trash. Clips in iCloud Drive › ClipPastry stay. (Or quit ClipPastry and drag it from Applications to the Trash.)
