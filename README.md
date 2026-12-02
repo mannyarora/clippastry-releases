@@ -66,11 +66,17 @@ Press **⌘P** or click the pin icon on a tile to pin something you paste often,
 ### Paste as plain text
 Hold **⌥ Option** while choosing (⌥Return or ⌥-click) to paste without fonts, colors or links. That's useful when copying from a web page into an email or document. Want that every time? Tick **Paste as Plain Text by Default** in the menu; then ⌥ keeps the formatting instead.
 
+<p align="center"><img src="docs/images/plain-before.png" width="420" alt="A normal paste with the web page's fonts and colors"> <img src="docs/images/plain-after.png" width="420" alt="The same text pasted as plain text"><br><sub>A normal paste (left) and the same text pasted as plain text (right)</sub></p>
+
 ### Fix text as you paste
 Right-click a text clip in the grid to paste it in **UPPERCASE**, **lowercase** or **Title Case**, **as one line** (great for text copied from a PDF, which breaks mid-sentence), or **without extra spaces**. The saved clip stays as it was.
 
+<p align="center"><img src="docs/images/fix-before.png" width="420" alt="Text copied from a PDF, broken mid-sentence"> <img src="docs/images/fix-after.png" width="420" alt="The same text pasted as one line"><br><sub>Copied from a PDF (left), and pasted with right-click → Paste as One Line (right)</sub></p>
+
 ### Copy the text out of a picture
 Hover over a picture or screenshot in the grid and click the text button (or right-click → **Paste Text from Picture**). ClipPastry reads the words in it and pastes them as text. It's done on your Mac; nothing is uploaded.
+
+<p align="center"><img src="docs/images/picture-text.png" width="420" alt="The grid with a boarding pass picture and its text button"> <img src="docs/images/picture-text-result.png" width="420" alt="The boarding pass text pasted as text"><br><sub>A picture of a boarding pass (left), and its words pasted as text (right)</sub></p>
 
 ### A popup for every copy
 A small, quiet popup shows what you just copied and which app it came from. You can turn it off, or move it to the top or bottom of the screen.
