@@ -58,6 +58,11 @@ Press **⌘P** or click the pin icon on a tile to pin something you paste often,
 <p align="center"><img src="docs/images/multi-select.png" width="640" alt="Three clips selected, with Paste, Together, Pin, iCloud, Delete and Done buttons"></p>
 <p align="center"><img src="docs/images/delete-confirm.png" width="640" alt="Confirmation: Remove 3 items from ClipPastry?"></p>
 
+### Paste pictures into Excel, one per cell
+⌘-click several clips in the grid and press **Return** in Excel: each one goes in its own cell, one below the other. **Pictures go inside their cells**, so they move and sort with your rows. Text keeps its line breaks in one cell, and rows and columns grow to fit. The first time, macOS asks to let ClipPastry work with Excel: click **OK**.
+
+<p align="center"><img src="docs/images/excel-select.png" width="420" alt="The grid with three photos selected"> <img src="docs/images/excel-cells.png" width="420" alt="Excel with the three photos inside cells B2, B3 and B4"></p>
+
 ### Paste as plain text
 Hold **⌥ Option** while choosing (⌥Return or ⌥-click) to paste without fonts, colors or links. That's useful when copying from a web page into an email or document. Want that every time? Tick **Paste as Plain Text by Default** in the menu; then ⌥ keeps the formatting instead.
 
