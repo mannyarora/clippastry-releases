@@ -69,7 +69,7 @@ A small, quiet popup shows what you just copied and which app it came from. You 
 <p align="center"><img src="docs/images/copied-popup.png" width="460" alt="Popup: Copied from Safari"></p>
 
 ### Screenshots go straight to ClipPastry
-Take a screenshot (⌘⇧3, ⌘⇧4 or ⌘⇧5) and ClipPastry copies it right away, so **⌘V ⌘V pastes it**. The file is still saved where your screenshots normally go.
+Take a screenshot (⌘⇧3, ⌘⇧4 or ⌘⇧5) and ClipPastry copies it right away, so **⌘V ⌘V pastes it**. The file is still saved where your screenshots normally go. To make screenshots arrive instantly, ClipPastry turns off macOS's little preview in the corner (while it shows, macOS holds the screenshot back about 5 seconds). Want it back? Tick **Show macOS Screenshot Preview** in ClipPastry's menu.
 
 <p align="center"><img src="docs/images/screenshot-popup.png" width="460" alt="Popup: Screenshot copied, ⌘V to paste"></p>
 
@@ -163,9 +163,9 @@ ClipPastry is signed and **notarized by Apple**, so it opens without any "uniden
 | Remember last … copies | 99 (slider 9–99) |
 | Keep History After Restart | On |
 | Ask What to Paste on ⌘V | On |
-| Paste Grid: Light / Dark Background, Reset Size and Position | Light, 3×3 in the bottom right |
+| PasteGrid Background: Light / Dark, Reset Size and Position | Light, 3×3 in the bottom right |
 | Copy New Screenshots | On |
-| Show Screenshot Thumbnail (macOS's corner preview) | Same as your Mac's setting (⌘⇧5 → Options) |
+| Show macOS Screenshot Preview (the corner preview) | Off, so screenshots arrive instantly |
 | Show Popup When Copying / Popup Position | On / Bottom |
 | Show Clipboard in Menu Bar | Off (icon only) |
 | Open at Login | On |
@@ -187,7 +187,7 @@ No, only the ⌘V shortcut does. Clicking Paste in a menu pastes as usual.
 Yes, two ways. **Save to iCloud Drive:** click ☁︎ on a clip and open it in the **Files** app on your iPhone (see [Send clips to your iPhone](#send-clips-to-your-iphone)). It stays there until you delete it. **Universal Clipboard:** pick any item in ClipPastry on your Mac and you can paste it on your iPhone within a couple of minutes. Things you copy on your iPhone usually show up in ClipPastry too.
 
 **How do I uninstall it?**
-Quit ClipPastry from its menu, then drag it from Applications to the Trash. To also remove your saved history, delete `~/Library/Application Support/ClipPastry`.
+Click the ClipPastry menu bar icon → **Uninstall ClipPastry…**. It asks first, then removes ClipPastry from Login Items and Privacy & Security, gives back macOS's screenshot preview, deletes your history and settings if you leave that ticked, and moves the app to the Trash. Clips in iCloud Drive › ClipPastry stay. (Or quit ClipPastry and drag it from Applications to the Trash.)
 
 ---
 
