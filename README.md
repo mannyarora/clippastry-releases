@@ -41,10 +41,11 @@ The search bar is always at the top of the grid. Start typing to filter your who
 
 ### Pin your favorites
 Press **⌘P** or click the pin icon on a tile to pin something you paste often, like your email address, home address, email signature or a standard reply.
-- Pinned clips live in the grid's own **Pinned** tab, so your recent copies get the whole grid. Press **Tab** (or click **Pinned**) to switch, then **⌘1**–**⌘9** or a click pastes one.
+- The grid's **Pinned** tab shows just your pinned clips. **Recent** shows everything you copied, newest first, pinned clips included (with a pin mark). Press **Tab** (or click a tab) to switch, then **⌘1**–**⌘9** or a click pastes one.
+- **The grid opens on the tab you used last**, so if you paste from Pinned, the next ⌘V opens on Pinned again.
 - They **never age out** and **survive Clear History**.
 - **Search looks in both tabs.**
-- **⌘V ⌘V still pastes your latest copy**, not a pin.
+- **⌘V ⌘V pastes the highlighted clip:** on Recent that's your latest copy; on Pinned it's the pin you pasted last.
 - **Protected:** you can't delete a pinned clip unless you unpin it. If you try, ClipPastry tells you and offers an **Unpin** button.
 
 <p align="center"><img src="docs/images/pinned-tab.png" width="640" alt="The Pinned tab: an email signature, a home address, an email address and a standard reply"></p>
