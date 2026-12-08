@@ -104,6 +104,8 @@ Need a boarding pass, an address, a link or a screenshot on your phone? Click **
 
 > **Tip:** touch and hold the ClipPastry folder → **Favorite** to reach it in one tap. If the folder isn't there yet, pull down to refresh, and check that iCloud Drive is on: **Settings → your name → iCloud → iCloud Drive**.
 
+**From your iPhone to your Mac.** It works the other way too. On your iPhone, tap the share button on a photo, a note or any file → **Save to Files** → **iCloud Drive › ClipPastry**. ClipPastry on your Mac copies it by itself as soon as iCloud brings it over (usually within a few seconds), so it's #1 when you press **⌘V**. Pictures arrive as pictures, `.txt` files as text, anything else as the file. Files ClipPastry saved there itself aren't copied back. Turn this off with **Copy What Arrives in iCloud Drive** in the menu.
+
 ### Lives in your menu bar
 Click the ClipPastry icon (a little grid that spells **C P**) for:
 - **Show Paste Grid** to open the grid,
@@ -182,6 +184,7 @@ ClipPastry is signed and **notarized by Apple**, so it opens without any "uniden
 | Paste as Plain Text by Default | Off (⌥ swaps) |
 | PasteGrid Background: Light / Dark, Reset Size and Position | Light, 3×3 in the bottom right |
 | Copy New Screenshots | On |
+| Copy What Arrives in iCloud Drive | On |
 | Show macOS Screenshot Preview (the corner preview) | Off, so screenshots arrive instantly |
 | Show Popup When Copying / Popup Position | On / Bottom |
 | Show Clipboard in Menu Bar | Off (icon only) |
