@@ -14,6 +14,8 @@
   <a href="https://github.com/mannyarora/clippastry-releases/releases/latest/download/ClipPastry.dmg"><b>⬇︎ Download ClipPastry for Mac</b></a> <sub>(ClipPastry.dmg, 2 MB)</sub>
   <br><a href="docs/ClipPastry-Guide.pdf">📄 Guide (PDF)</a> &nbsp;·&nbsp; <a href="https://github.com/mannyarora/clippastry-releases/releases">📝 Release notes</a>
   &nbsp;·&nbsp; <a href="https://clippastry.com">🌐 clippastry.com</a>
+  <br><sub>✓ Notarized by Apple &nbsp;·&nbsp; ✓ Your clips stay on your Mac, unless you send them to iCloud &nbsp;·&nbsp; ✓ Always asks before deleting anything you remove</sub>
+  <br><sub>Free, and provided "as is", without warranty: you use it at your own risk. See the <a href="#license">License</a>.</sub>
 </p>
 
 <p align="center">
@@ -217,6 +219,7 @@ Click the ClipPastry menu bar icon → **Uninstall ClipPastry…**. It asks firs
 
 - **Free for everyone:** personal and commercial use, at home or at a business, school or other organization. No license request needed.
 - Please don't sell, modify or redistribute ClipPastry. Share this page instead.
+- **No warranty:** ClipPastry is provided "as is", without warranty of any kind, and the author is not liable for any damages arising from its use. You use it at your own risk.
 
 Full terms are in [LICENSE.md](LICENSE.md). ClipPastry includes [Sparkle](https://sparkle-project.org) for updates; see [THIRD-PARTY-NOTICES.md](THIRD-PARTY-NOTICES.md).
 
