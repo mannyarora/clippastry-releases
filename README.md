@@ -48,7 +48,7 @@ Press **⌘P** or click the pin icon on a tile to pin something you paste often,
 - They **never age out** and **survive Clear History**.
 - **Search looks in both tabs.**
 - **⌘V ⌘V pastes the highlighted clip:** on Recent that's your latest copy; on Pinned it's the pin you pasted last.
-- **Protected:** you can't delete a pinned clip unless you unpin it. If you try, ClipPastry tells you and offers an **Unpin** button.
+- **Delete from either tab:** hover over a pinned clip and click ✕. ClipPastry asks first and warns that the clip is pinned.
 
 <p align="center"><img src="docs/images/pinned-tab.png" width="640" alt="The Pinned tab: an email signature, a home address, an email address and a standard reply"></p>
 
@@ -56,7 +56,7 @@ Press **⌘P** or click the pin icon on a tile to pin something you paste often,
 - **Select:** **⌘-click** tiles, **Shift-click** for a range, or **⌘A** for all.
 - **Paste them:** press **Return** or click **Paste**, and they're pasted one after another in the order you picked them, pictures too. **⇧Return** or **Together** joins the text into one paste, each clip on its own line.
 - **Delete them:** press **⌫** or click **Delete…** (for one clip, hover over its tile and click ✕).
-- ClipPastry **always asks first**, and **Esc** keeps everything. Pinned clips are never removed this way.
+- ClipPastry **always asks first**, and **Esc** keeps everything. It tells you if any of them are pinned.
 
 <p align="center"><img src="docs/images/multi-select.png" width="640" alt="Three clips selected, with Paste, Together, Pin, iCloud, Delete and Done buttons"></p>
 <p align="center"><img src="docs/images/delete-confirm.png" width="640" alt="Confirmation: Remove 3 items from ClipPastry?"></p>
@@ -72,7 +72,7 @@ Hold **⌥ Option** while choosing (⌥Return or ⌥-click) to paste without fon
 <p align="center"><img src="docs/images/plain-before.png" width="420" alt="A normal paste with the web page's fonts and colors"> <img src="docs/images/plain-after.png" width="420" alt="The same text pasted as plain text"><br><sub>A normal paste (left) and the same text pasted as plain text (right)</sub></p>
 
 ### Fix text as you paste
-Right-click a text clip in the grid to paste it in **UPPERCASE**, **lowercase** or **Title Case**, **as one line** (great for text copied from a PDF, which breaks mid-sentence), or **without extra spaces**. The saved clip stays as it was.
+Right-click a text clip in the grid (or hover and click its **⋯** button) to paste it in **UPPERCASE**, **lowercase** or **Title Case**, **as one line** (great for text copied from a PDF, which breaks mid-sentence), or **without extra spaces**. The saved clip stays as it was.
 
 <p align="center"><img src="docs/images/fix-before.png" width="420" alt="Text copied from a PDF, broken mid-sentence"> <img src="docs/images/fix-after.png" width="420" alt="The same text pasted as one line"><br><sub>Copied from a PDF (left), and pasted with right-click → Paste as One Line (right)</sub></p>
 
@@ -135,7 +135,7 @@ ClipPastry checks for new versions once a day and offers to install them. You ca
 | **⌘1** … **⌘9** | Paste tile 1 to 9 |
 | **⌥** + any of the above | Paste as plain text (or with formatting, if plain text is your default) |
 | **Tab** | Switch between Recent and Pinned |
-| **Right-click** a tile | Paste in UPPERCASE / lowercase / Title Case, as one line, without extra spaces; or paste the text in a picture |
+| **Right-click** a tile (or its **⋯** button) | Paste in UPPERCASE / lowercase / Title Case, as one line, without extra spaces; or paste the text in a picture |
 | *type anything* | Search (numbers too) |
 | **← ↑ ↓ →** | Move around the grid |
 | **⌘P** | Pin / unpin |
@@ -145,7 +145,7 @@ ClipPastry checks for new versions once a day and offers to install them. You ca
 | **⌫** | Remove (asks first) |
 | **Esc** | Clear the search, clear the selection, or close |
 | **Red dot** (top left) | Close the grid |
-| **⌃⌘V** (anywhere) | Open the grid any time |
+| **⌃⌘V** (anywhere) | Open the grid any time, even in a password field |
 
 ---
 
@@ -197,7 +197,7 @@ ClipPastry is signed and **notarized by Apple**, so it opens without any "uniden
 ## FAQ
 
 **Sometimes ⌘V just pastes without the grid. Why?**
-When a password box is selected, in any app or browser, macOS turns on *secure input* and hides key presses from every app, ClipPastry included. Click out of the password box and the grid comes back.
+When a password box is selected, in any app or browser, macOS turns on *secure input* and hides key presses from every app, ClipPastry included. Click out of the password box and the grid comes back. **To paste into a password box, press ⌃⌘V:** it still opens the grid. If an app (often a browser) keeps secure input on after you've moved on, ClipPastry tells you which one.
 
 **⌘V never shows the grid.**
 ClipPastry doesn't have the Accessibility permission. Click its menu bar icon → **Needs Accessibility access…** and switch ClipPastry on. If it already looks on, macOS is holding an old permission from an earlier copy: select ClipPastry in that list, click **−** to remove it, then click **Needs Accessibility access…** again and switch it on. (⌃⌘V opens the grid even without the permission.)
