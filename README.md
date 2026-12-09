@@ -159,6 +159,7 @@ ClipPastry checks for new versions once a day and offers to install them. You ca
    <img src="docs/images/allow-accessibility.png" width="520" alt="System Settings, Device Control and Data Access: the switch next to ClipPastry.app is on (circled)."><br>
    If it already looks on but ⌘V doesn't show the grid, see [⌘V never shows the grid](#faq).
 5. macOS may also ask to let ClipPastry see the folder your screenshots are saved to (Desktop or Downloads). Allow it if you want screenshots in ClipPastry.
+6. **Do the quick setup** (about two minutes). Instead of reading about it, you try it: copy two things and paste the first with the grid, paste a picture, pin a clip (each is ticked off as you go), and optionally paste three sample pictures into Word or Excel. ClipPastry also makes your iPhone folder, **iCloud Drive › ClipPastry**, with a welcome picture in it. The practice clips are cleared when you click Done.
 
 ClipPastry is signed and **notarized by Apple**, so it opens without any "unidentified developer" warning.
 
